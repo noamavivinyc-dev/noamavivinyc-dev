@@ -1,6 +1,8 @@
 # Noam Avivi
 
-Founder of [Witness](https://thewitnessapp.com) and an Economics student at Amherst College, graduating December 2026. Based in New York.
+Economics student at Amherst College, graduating December 2026, and founder of [Witness](https://thewitnessapp.com). Based in New York.
+
+**Website:** [noamavivi.com](https://noamavivi.com)
 
 I build products from the initial problem through the interface, implementation, and launch. My work spans AI assistants, speech tools, mobile apps, and software for real businesses. I’m interested in product development, go-to-market, and the operational work that turns a prototype into something people can use.
 
@@ -44,4 +46,4 @@ I also build websites for local businesses, including automotive services, resta
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/noam-avivi-79a99b220/) · [Email](mailto:noamavivi.nyc@gmail.com) · [Witness](https://thewitnessapp.com)
+[noamavivi.com](https://noamavivi.com) · [LinkedIn](https://www.linkedin.com/in/noam-avivi-79a99b220/) · [X](https://x.com/NoamAvivi_) · [Email](mailto:noam@noamavivi.com) · [Witness](https://thewitnessapp.com)
